@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "Default": {
-      "commandName": "Project",      
-      "environmentVariables": {}
-    }    
-  }
-}

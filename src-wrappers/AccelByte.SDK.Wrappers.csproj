@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Wrapper layer: Core plus only the services it wraps (IAM OAuth2 wrapper: Iam, Loginqueue; managed WS wrappers: Lobby, Chat, Dshub, Watchdog). -->
+  <PropertyGroup>
+    <RootNamespace>AccelByte.SDK</RootNamespace>
+    <AssemblyName>AccelByte.SDK.Wrappers</AssemblyName>
+    <Description>AccelByte SDK V2 — convenience wrapper layer. Orchestrates Core + the Iam and Loginqueue services.</Description>
+    <PackageId>AccelByte.Sdk.Wrappers</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AccelByte.SDK.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\AccelByte.SDK.Core.csproj" />
+    <ProjectReference Include="..\services\Iam\AccelByte.SDK.Iam.csproj" />
+    <ProjectReference Include="..\services\LoginQueue\AccelByte.SDK.LoginQueue.csproj" />
+    <ProjectReference Include="..\services\Lobby\AccelByte.SDK.Lobby.csproj" />
+    <ProjectReference Include="..\services\Chat\AccelByte.SDK.Chat.csproj" />
+    <ProjectReference Include="..\services\Dshub\AccelByte.SDK.Dshub.csproj" />
+    <ProjectReference Include="..\services\Watchdog\AccelByte.SDK.Watchdog.csproj" />
+  </ItemGroup>
+
+</Project>

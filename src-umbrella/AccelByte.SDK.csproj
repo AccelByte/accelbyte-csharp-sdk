@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Umbrella (meta) package: no code, only references. One reference to AccelByte.SDK gives
+       Core + every service + Wrappers, for consumers that do not want to pick services. -->
+  <PropertyGroup>
+    <AssemblyName>AccelByte.SDK</AssemblyName>
+    <RootNamespace>AccelByte.SDK</RootNamespace>
+    <PackageId>AccelByte.Sdk</PackageId>
+    <Description>AccelByte SDK V2 — umbrella package: Core, all service clients and the wrapper layer.</Description>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\AccelByte.SDK.Core.csproj" />
+    <ProjectReference Include="..\src-wrappers\AccelByte.SDK.Wrappers.csproj" />
+    <ProjectReference Include="../services/Achievement/AccelByte.SDK.Achievement.csproj" />
+    <ProjectReference Include="../services/Ams/AccelByte.SDK.Ams.csproj" />
+    <ProjectReference Include="../services/Basic/AccelByte.SDK.Basic.csproj" />
+    <ProjectReference Include="../services/Challenge/AccelByte.SDK.Challenge.csproj" />
+    <ProjectReference Include="../services/Chat/AccelByte.SDK.Chat.csproj" />
+    <ProjectReference Include="../services/CloudSave/AccelByte.SDK.CloudSave.csproj" />
+    <ProjectReference Include="../services/Csm/AccelByte.SDK.Csm.csproj" />
+    <ProjectReference Include="../services/Dshub/AccelByte.SDK.Dshub.csproj" />
+    <ProjectReference Include="../services/GameTelemetry/AccelByte.SDK.GameTelemetry.csproj" />
+    <ProjectReference Include="../services/Gdpr/AccelByte.SDK.Gdpr.csproj" />
+    <ProjectReference Include="../services/Group/AccelByte.SDK.Group.csproj" />
+    <ProjectReference Include="../services/Iam/AccelByte.SDK.Iam.csproj" />
+    <ProjectReference Include="../services/Inventory/AccelByte.SDK.Inventory.csproj" />
+    <ProjectReference Include="../services/Leaderboard/AccelByte.SDK.Leaderboard.csproj" />
+    <ProjectReference Include="../services/Legal/AccelByte.SDK.Legal.csproj" />
+    <ProjectReference Include="../services/Lobby/AccelByte.SDK.Lobby.csproj" />
+    <ProjectReference Include="../services/LoginQueue/AccelByte.SDK.LoginQueue.csproj" />
+    <ProjectReference Include="../services/Matchmaking/AccelByte.SDK.Matchmaking.csproj" />
+    <ProjectReference Include="../services/Platform/AccelByte.SDK.Platform.csproj" />
+    <ProjectReference Include="../services/Reporting/AccelByte.SDK.Reporting.csproj" />
+    <ProjectReference Include="../services/SeasonPass/AccelByte.SDK.SeasonPass.csproj" />
+    <ProjectReference Include="../services/Session/AccelByte.SDK.Session.csproj" />
+    <ProjectReference Include="../services/SessionHistory/AccelByte.SDK.SessionHistory.csproj" />
+    <ProjectReference Include="../services/Social/AccelByte.SDK.Social.csproj" />
+    <ProjectReference Include="../services/Ugc/AccelByte.SDK.Ugc.csproj" />
+    <ProjectReference Include="../services/Watchdog/AccelByte.SDK.Watchdog.csproj" />
+
+  </ItemGroup>
+
+</Project>

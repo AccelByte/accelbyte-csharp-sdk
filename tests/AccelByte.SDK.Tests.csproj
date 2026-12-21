@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0</TargetFrameworks>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AccelByte.SDK.Tests</RootNamespace>
+    <AssemblyName>AccelByte.SDK.Tests</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NUnit" Version="3.*" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.*" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Auth/testdata/token-validation-fixtures.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../src/AccelByte.SDK.Core.csproj" />
+    <ProjectReference Include="../src-wrappers/AccelByte.SDK.Wrappers.csproj" />
+    <ProjectReference Include="../services/Iam/AccelByte.SDK.Iam.csproj" />
+    <ProjectReference Include="../services/Basic/AccelByte.SDK.Basic.csproj" />
+    <ProjectReference Include="../services/LoginQueue/AccelByte.SDK.LoginQueue.csproj" />
+    <ProjectReference Include="../services/Lobby/AccelByte.SDK.Lobby.csproj" />
+    <ProjectReference Include="../services/Chat/AccelByte.SDK.Chat.csproj" />
+    <ProjectReference Include="../services/Dshub/AccelByte.SDK.Dshub.csproj" />
+    <ProjectReference Include="../services/Watchdog/AccelByte.SDK.Watchdog.csproj" />
+  </ItemGroup>
+
+
+</Project>

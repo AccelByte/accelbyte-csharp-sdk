@@ -1,3 +1,11 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [1.0.0] (2026-12-21)
+
+First release of the modular AccelByte C# SDK, as version 1.0.0, after 0.81.0. Each service is its own package, so you can reference only the services you need. The wrappers add login and token management and the managed WebSockets for Lobby, Chat, DSHub and Watchdog.
+
 <a name="v0.81.0"></a>
 ## [v0.81.0]
 

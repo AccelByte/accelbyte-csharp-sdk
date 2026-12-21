@@ -1,0 +1,18 @@
+<!-- Created once by codegen (templates/csharp-sdk-v2/gen_service.sh); safe to edit.
+     Shared properties (target frameworks, LangVersion, version, authors) come from
+     the repo-root Directory.Build.props. This project depends on AccelByte.SDK.Core
+     only; never reference a sibling service. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>AccelByte.SDK.Reporting</AssemblyName>
+    <RootNamespace>AccelByte.SDK.Services.Reporting</RootNamespace>
+    <PackageId>AccelByte.Sdk.Api.Reporting</PackageId>
+    <Description>AccelByte SDK V2 — Reporting service client.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AccelByte.SDK.Core.csproj" />
+  </ItemGroup>
+
+</Project>

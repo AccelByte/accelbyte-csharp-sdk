@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Core contains no service code and references no service. Shared properties come from
+       the repo-root Directory.Build.props. -->
+  <PropertyGroup>
+    <RootNamespace>AccelByte.SDK</RootNamespace>
+    <AssemblyName>AccelByte.SDK.Core</AssemblyName>
+    <Description>AccelByte SDK V2 — pure C# core runtime. Zero engine dependencies.</Description>
+    <PackageId>AccelByte.Sdk.Core</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>

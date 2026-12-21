@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Example program: not packed, not part of AccelByte.SDK.sln. -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFrameworks></TargetFrameworks>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>AccelByte.SDK.Examples</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AccelByte.SDK.Core.csproj" />
+    <ProjectReference Include="..\..\services\Iam\AccelByte.SDK.Iam.csproj" />
+    <ProjectReference Include="..\..\services\Lobby\AccelByte.SDK.Lobby.csproj" />
+    <ProjectReference Include="..\..\src-wrappers\AccelByte.SDK.Wrappers.csproj" />
+  </ItemGroup>
+
+</Project>
