@@ -9,12 +9,15 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <!-- Generated models/services carry no XML docs. -->
     <NoWarn>$(NoWarn);CS1591</NoWarn>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>AccelByte</Authors>
     <RepositoryUrl>https://github.com/AccelByte/accelbyte-csharp-sdk</RepositoryUrl>
     <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageProjectUrl>https://github.com/AccelByte/accelbyte-csharp-sdk</PackageProjectUrl>
+    <PackageReadmeFile Condition="Exists('$(MSBuildProjectDirectory)/README.md')">README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)LICENSE.md" Pack="true" PackagePath="" Visible="false" />
+    <None Include="$(MSBuildProjectDirectory)/README.md" Condition="Exists('$(MSBuildProjectDirectory)/README.md')" Pack="true" PackagePath="" Visible="false" />
   </ItemGroup>
 </Project>

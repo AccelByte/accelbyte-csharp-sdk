@@ -11,7 +11,7 @@ namespace AccelByte.SDK
         public const string HeaderName = "AccelByte-SDK-Version";
 
         /// <summary>Reported when no version was configured.</summary>
-        public const string DefaultVersion = "1.0.0";
+        public const string DefaultVersion = "1.0.1";
 
         private static string version = DefaultVersion;
         public static string Version => version;
